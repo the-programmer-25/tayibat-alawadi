@@ -1,77 +1,127 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#2e9b45">
+<meta name="theme-color" content="#63b32e">
 <title>طيبات العوضي</title>
-<link rel="manifest" href="manifest.json">
+
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f5f8f4;color:#17321d}
-button,input{font:inherit} .app{max-width:520px;margin:auto;min-height:100vh;background:#fff}
-header{height:68px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #edf1ed;position:sticky;top:0;background:#fff;z-index:5}
-.logo{display:flex;align-items:center;gap:7px;font-weight:800;color:#197b31;font-size:20px}.apple{font-size:26px}
-.icon{border:0;background:#f4f7f3;border-radius:12px;width:40px;height:40px}
-main{padding:16px 14px 90px}.welcome{background:linear-gradient(135deg,#f4faef,#fff);border:1px solid #edf3e9;border-radius:18px;padding:16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 5px 18px #17321d0b}
-.welcome b{font-size:18px}.avatar{width:48px;height:48px;border-radius:50%;background:#d9ecd2;display:grid;place-items:center;font-size:25px}
-.card{background:#fff;border:1px solid #edf1ed;border-radius:18px;padding:16px;margin-top:14px;box-shadow:0 5px 18px #17321d0a}.title{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px;font-weight:800}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:#f7faf6;border-radius:14px;padding:14px;text-align:center}.big{font-size:25px;font-weight:900;color:#16823a}.muted{color:#78907d;font-size:12px}
-.progress{height:10px;background:#e8eee8;border-radius:99px;overflow:hidden;margin-top:8px}.bar{height:100%;background:#32a34b;border-radius:99px}
-.meals{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.meal{background:#f7faf6;border-radius:15px;padding:10px 5px;text-align:center;font-size:12px}.food{font-size:27px;display:block;margin-bottom:4px}
-.waterRing{width:150px;height:150px;border-radius:50%;margin:10px auto 18px;background:conic-gradient(#28a9e7 0 225deg,#e9eeee 225deg);display:grid;place-items:center}.waterInner{width:116px;height:116px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center}
-.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.green{background:#24933e;color:white;border:0;border-radius:13px;padding:13px;font-weight:800}.outline{background:#fff;color:#258c3c;border:1px solid #2d9a45;border-radius:13px;padding:12px;font-weight:800}
-.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:70px;background:#fff;border-top:1px solid #e9eee9;display:grid;grid-template-columns:repeat(5,1fr);z-index:10}.nav button{border:0;background:#fff;color:#758379;font-size:11px}.nav button.active{color:#22903c;font-weight:800}.nav span{display:block;font-size:20px;margin-bottom:3px}
-.screen{display:none}.screen.active{display:block}
-.list{display:flex;flex-direction:column;gap:9px}.row{display:flex;justify-content:space-between;align-items:center;padding:14px;background:#f8faf7;border-radius:14px}
-.ai{background:linear-gradient(160deg,#f2f9ef,#fff);text-align:center}.robot{font-size:65px;margin:8px}.bubble{background:#eef6e9;border-radius:15px;padding:12px;margin:8px 0}
-input{width:100%;padding:13px;border:1px solid #dce6dc;border-radius:13px;outline:none}
-.hero{min-height:calc(100vh - 68px);display:grid;place-items:center;text-align:center;padding:35px;background:linear-gradient(180deg,#fff,#f1f8ed)}
-.hero .biglogo{font-size:105px}.hero h1{color:#258f3d;font-size:35px;margin:5px}.hero p{color:#6e8273}.featureGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.feature{padding:15px;background:#f7faf6;border-radius:15px;text-align:center}.feature b{display:block;margin-top:5px}
-</style>
-</head>
-<body>
-<div class="app">
-<header><button class="icon" onclick="alert('قائمة طيبات العوضي')">☰</button><div class="logo"><span>طيبات العوضي</span><span class="apple">🍏</span></div><button class="icon">🔔</button></header>
-
-<main>
-<section id="home" class="screen active">
-<div class="welcome"><div><div class="muted">جاهز ليوم صحي أفضل؟</div><b>مرحباً <span id="userName">حسين</span> 👋</b></div><div class="avatar">👨🏻</div></div>
-<div class="card"><div class="title"><span>ملخص اليوم</span><span class="muted">التفاصيل</span></div>
-<div class="stats"><div class="stat"><div class="big">320</div><div class="muted">🔥 سعرة تقديرية</div></div><div class="stat"><div class="big">5 / 8</div><div class="muted">💧 أكواب ماء</div></div></div>
-<div style="margin-top:15px"><div class="muted">التقدم اليومي</div><div class="progress"><div class="bar" style="width:75%"></div></div></div></div>
-<div class="card"><div class="title"><span>الوجبات اليوم</span><span class="muted">عرض الكل</span></div><div class="meals">
-<div class="meal"><span class="food">🥣</span>فطور</div><div class="meal"><span class="food">🍗</span>غداء</div><div class="meal"><span class="food">🥗</span>عشاء</div><div class="meal"><span class="food">🥜</span>سناك</div>
-</div></div>
-<div class="card"><div class="title">اليوم الصحي</div><div class="actions"><button class="green" onclick="show('meals')">🍎 الوجبات</button><button class="outline" onclick="show('water')">💧 الماء</button></div></div>
-</section>
-
-<section id="meals" class="screen"><div class="card"><div class="title"><span>الوجبات</span><span>📅 اليوم</span></div><div class="meals"><div class="meal">فطور</div><div class="meal">غداء</div><div class="meal">عشاء</div><div class="meal">سناك</div></div>
-<div class="card" style="margin-top:12px"><div class="title">فطور صحي <span class="muted">420 سعرة</span></div><div class="row">🥣 شوفان بالحليب <b>250</b></div><div class="row">🍌 موز <b>90</b></div><div class="row">🥜 لوز <b>80</b></div><button class="green" style="width:100%;margin-top:10px">＋ إضافة طعام</button></div></div></section>
-
-<section id="water" class="screen"><div class="card" style="text-align:center"><h2>شرب الماء</h2><div class="waterRing"><div class="waterInner"><div><div style="font-size:25px;font-weight:900">5 / 8</div><div class="muted">أكواب</div></div></div></div><b>💧 أنت على الطريق الصحيح!</b><p class="muted">الهدف اليومي: 8 أكواب</p><div class="featureGrid" id="cups"></div><button class="green" style="width:100%;margin-top:14px" onclick="addWater()">＋ تسجيل كوب ماء</button></div></section>
-
-<section id="activity" class="screen"><div class="card"><div class="title">النشاط</div><div class="stats"><div class="stat"><div class="big">286</div><div class="muted">🔥 سعرة محروقة</div></div><div class="stat"><div class="big">45</div><div class="muted">🚶 دقيقة نشاط</div></div></div></div><div class="card"><div class="title">الأنشطة اليوم</div><div class="list"><div class="row">🚶 المشي <b>230 سعرة</b></div><div class="row">🏋️ تمارين منزلية <b>150 سعرة</b></div><div class="row">🚴 ركوب الدراجة <b>180 سعرة</b></div></div></div></section>
-
-<section id="summary" class="screen"><div class="card"><div class="title">ملخص وتقدم</div><div class="stats"><div class="stat"><div class="big">1560</div><div class="muted">متوسط السعرات / يوم</div></div><div class="stat"><div class="big">6.5</div><div class="muted">متوسط الماء / يوم</div></div></div></div><div class="card"><div class="title">أهدافك</div><div class="list"><div>خسارة الوزن<div class="progress"><div class="bar" style="width:55%"></div></div></div><div>8 أكواب ماء يومياً<div class="progress"><div class="bar" style="width:80%"></div></div></div><div>30 دقيقة نشاط<div class="progress"><div class="bar" style="width:75%"></div></div></div></div></div></section>
-
-<section id="profile" class="screen"><div class="card" style="text-align:center"><div class="avatar" style="margin:auto">👨🏻</div><h2 id="profileName">حسين العوضي</h2><p class="muted">ملفك الشخصي</p></div><div class="card"><div class="title">اسم المستخدم</div><input id="nameInput" value="حسين"><button class="green" style="width:100%;margin-top:10px" onclick="saveName()">حفظ الاسم</button></div><div class="card list"><div class="row">👤 البيانات الشخصية <span>›</span></div><div class="row">🎯 أهدافي <span>›</span></div><div class="row">🔔 التنبيهات <span>›</span></div><div class="row">⚙️ الإعدادات <span>›</span></div></div></section>
-
-<section id="ai" class="screen"><div class="card ai"><div class="robot">🤖</div><h2>مدرب AI</h2><p>مرحباً <span id="aiName">حسين</span>! أنا مدربك الذكي، هنا لمساعدتك على تحقيق أهدافك الصحية.</p><div class="bubble">ما هي وجبة صحية لزيادة الطاقة؟</div><div class="bubble">أريد خطة غذائية لإنقاص الوزن</div><div class="bubble">كم أحتاج من الماء يومياً؟</div><input placeholder="اسأل مدرب AI..." style="margin-top:10px"></div></section>
-</main>
-<nav class="nav">
-<button class="active" onclick="show('home',this)"><span>⌂</span>الرئيسية</button>
-<button onclick="show('meals',this)"><span>🍎</span>الوجبات</button>
-<button onclick="show('activity',this)"><span>🏃</span>النشاط</button>
-<button onclick="show('summary',this)"><span>📈</span>الملخص</button>
-<button onclick="show('profile',this)"><span>👤</span>الملف</button>
-</nav>
-</div>
-<script>
-let water=5;
-function show(id,btn){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));if(btn)btn.classList.add('active');window.scrollTo(0,0)}
-function addWater(){if(water<8)water++;renderWater();alert('تم تسجيل كوب ماء 💧')}
-function renderWater(){let c=document.getElementById('cups');c.innerHTML='';for(let i=1;i<=8;i++){let d=document.createElement('div');d.className='feature';d.textContent=(i<=water?'💧':'🥛')+' '+i;c.appendChild(d)}}
-function saveName(){let n=document.getElementById('nameInput').value.trim()||'المستخدم';localStorage.name=n;document.getElementById('userName').textContent=n;document.getElementById('aiName').textContent=n;document.getElementById('profileName').textContent=n+' العوضي'}
-let saved=localStorage.name;if(saved){document.getElementById('nameInput').value=saved;document.getElementById('userName').textContent=saved;document.getElementById('aiName').textContent=saved;document.getElementById('profileName').textContent=saved+' العوضي'}renderWater();
-</script>
-</body></html>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,"Tahoma",sans-serif;
+  background:#f5f8f3;
+  color:#18351d;
+}
+button,input,select{font-family:inherit}
+button{cursor:pointer;border:0}
+.app{
+  max-width:520px;
+  margin:auto;
+  min-height:100vh;
+  background:#f8faf7;
+  padding-bottom:82px;
+}
+header{
+  background:linear-gradient(135deg,#63b32e,#3f8f27);
+  color:white;
+  padding:22px 20px 28px;
+  border-radius:0 0 28px 28px;
+  box-shadow:0 5px 20px #0002;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.logo{
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:#fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:32px;
+}
+.brand h1{
+  margin:0;
+  font-size:22px;
+}
+.brand small{
+  opacity:.9;
+}
+.greeting{
+  margin-top:24px;
+}
+.greeting h2{
+  margin:0 0 7px;
+  font-size:25px;
+}
+.greeting p{
+  margin:0;
+  opacity:.9;
+}
+.page{
+  display:none;
+  padding:18px;
+}
+.page.active{display:block}
+.card{
+  background:white;
+  border-radius:20px;
+  padding:17px;
+  margin-bottom:15px;
+  box-shadow:0 3px 15px #18351d12;
+}
+.card-title{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:14px;
+}
+.card-title h3{
+  margin:0;
+  font-size:18px;
+}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+}
+.stat{
+  padding:16px;
+  background:#f1f8ed;
+  border-radius:17px;
+}
+.stat .icon{font-size:25px}
+.stat strong{
+  display:block;
+  font-size:22px;
+  margin-top:6px;
+}
+.stat span{
+  color:#68766a;
+  font-size:13px;
+}
+.progress{
+  height:10px;
+  background:#e5ebdf;
+  border-radius:20px;
+  overflow:hidden;
+  margin-top:10px;
+}
+.progress div{
+  height:100%;
+  background:#63b32e;
+  border-radius:20px;
+  width:0%;
+  transition:.3s;
+}
+.primary{
+  width:100%;
+  padding:14px;
+  border-radius:15px;
+  background:#63b32e;
+  color:white;
